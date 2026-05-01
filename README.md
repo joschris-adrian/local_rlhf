@@ -3,7 +3,7 @@
 A fully local, zero-cost Reinforcement Learning from Human Feedback (RLHF) pipeline
 built on small open-source language models. Demonstrates **end-to-end alignment**:
 supervised fine-tuning, synthetic preference generation, reward modeling, DPO
-alignment, and interactive serving — all runnable on an **8 GB RAM machine**.
+alignment, and interactive serving 
 
 ---
 
@@ -169,9 +169,9 @@ These fixes are required when running with `transformers >= 4.45`:
 
 ## Notes
 
-- Designed for **8 GB RAM** machines (CPU-friendly)
+- CPU-friendly
 - Uses **LoRA adapters** to keep fine-tuning lightweight
-- **Synthetic preferences** avoid paid annotation
+- **Synthetic preferences** to avoid paid annotation
 - Models and generated data files are gitignored — only source code,
   configs, raw docs, and prompts are committed
 
