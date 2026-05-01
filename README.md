@@ -1,4 +1,3 @@
-```markdown
 # Local RLHF Document Assistant
 
 A fully local, zero-cost Reinforcement Learning from Human Feedback (RLHF) pipeline
@@ -21,34 +20,45 @@ alignment, and interactive serving — all runnable on an **8 GB RAM machine**.
 ---
 
 ## Project Structure
+
 ```
 local-rlhf/
 ├─ data/
-│  ├─ docs/              # raw text corpus
-│  ├─ prompts.jsonl      # supervised dataset
-│  ├─ candidates.jsonl   # sampled answers
-│  ├─ prefs.jsonl        # preference pairs
-│  └─ chunks.jsonl       # document chunks
-├─ models/
-│  ├─ base_model/        # distilgpt2
-│  ├─ sft_lora/          # SFT LoRA checkpoint
-│  ├─ reward_model/      # DistilBERT reward model
-│  └─ dpo_lora/          # RLHF-aligned model
+│  ├─ docs/              # raw text corpus (committed)
+│  ├─ prompts.jsonl      # supervised dataset (committed)
+│  ├─ candidates.jsonl   # generated — gitignored
+│  ├─ prefs.jsonl        # generated — gitignored
+│  └─ chunks.jsonl       # generated — gitignored
+├─ models/               # all model dirs — gitignored
+│  ├─ base_model/
+│  ├─ sft_lora/
+│  ├─ reward_model/
+│  └─ dpo_lora/
 ├─ src/
-│  ├─ ingest.py          # document ingestion & chunking
-│  ├─ embed.py           # embeddings + FAISS index
-│  ├─ sft_train.py       # supervised fine-tuning
-│  ├─ gen_candidates.py  # candidate answer generation
-│  ├─ make_prefs.py      # synthetic preference pairs
-│  ├─ train_reward.py    # reward model training
-│  ├─ dpo_train.py       # DPO alignment
-│  └─ serve.py           # Gradio demo
+│  ├─ __init__.py
+│  ├─ ingest.py
+│  ├─ embed.py
+│  ├─ sft_train.py
+│  ├─ gen_candidates.py
+│  ├─ make_prefs.py
+│  ├─ train_reward.py
+│  ├─ dpo_train.py
+│  └─ serve.py
 ├─ configs/
 │  ├─ sft.yaml
 │  ├─ reward.yaml
 │  └─ dpo.yaml
 ├─ tests/
-│  └─ test_ingest.py     # unit test example
+│  ├─ test_candidate.py
+│  ├─ test_dataset.py
+│  ├─ test_dpo.py
+│  ├─ test_embed.py
+│  ├─ test_ingest.py
+│  ├─ test_prefs.py
+│  ├─ test_reward.py
+│  ├─ test_serve.py
+│  └─ test_sft.py
+├─ conftest.py
 ├─ requirements.txt
 └─ README.md
 ```
@@ -170,4 +180,3 @@ These fixes are required when running with `transformers >= 4.45`:
 ## License
 
 MIT License. Free to use, modify, and distribute.
-
