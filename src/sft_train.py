@@ -12,10 +12,10 @@ from peft import LoraConfig, get_peft_model
 
 # Config
 MODEL_NAME = "distilgpt2"   # small model for low memory
-DATA_PATH = "data/prompts.jsonl"  # your supervised dataset
+DATA_PATH = "data/prompts.jsonl"  
 OUTPUT_DIR = "models/sft_lora"
 
-BATCH_SIZE = 2              # keep tiny for 8 GB RAM
+BATCH_SIZE = 2              
 GRAD_ACCUM = 4              # accumulate to simulate larger batch
 EPOCHS = 3
 LR = 2e-4
@@ -66,7 +66,7 @@ args = TrainingArguments(
     save_strategy="epoch",
     eval_strategy="no",
     fp16=False,              # disable mixed precision for CPU
-    dataloader_num_workers=0 # keep low for RAM
+    dataloader_num_workers=0 # keeping low for RAM
 )
 
 # Trainer
