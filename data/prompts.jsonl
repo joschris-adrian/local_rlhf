@@ -1,0 +1,66 @@
+{"prompt": "What is RLHF?", "response": "RLHF stands for Reinforcement Learning from Human Feedback. It aligns models with human preferences."}
+{"prompt": "Explain LoRA", "response": "LoRA is a parameter-efficient fine-tuning method that injects small trainable adapters into large models."}
+{"prompt": "Summarize the first law of thermodynamics", "response": "Energy cannot be created or destroyed, only transformed from one form to another."}
+{"prompt": "What is a transformer model?", "response": "A transformer is a neural network architecture based on self-attention, widely used in NLP."}
+{"prompt": "Explain overfitting", "response": "Overfitting occurs when a model learns noise in the training data and fails to generalize."}
+{"prompt": "What is gradient descent?", "response": "Gradient descent is an optimization algorithm that updates parameters by moving opposite the gradient of loss."}
+{"prompt": "Explain cosine similarity", "response": "Cosine similarity measures the angle between two vectors, indicating how similar they are in direction."}
+{"prompt": "What is FAISS?", "response": "FAISS is a library for efficient similarity search and clustering of dense vectors."}
+{"prompt": "Explain supervised learning", "response": "Supervised learning trains models on labeled data where inputs are paired with correct outputs."}
+{"prompt": "What is unsupervised learning?", "response": "Unsupervised learning finds hidden patterns in unlabeled data, such as clustering or dimensionality reduction."}
+{"prompt": "Explain reinforcement learning", "response": "Reinforcement learning trains agents to maximize cumulative reward by interacting with an environment."}
+{"prompt": "What is a dataset?", "response": "A dataset is a structured collection of data used for training or evaluating models."}
+{"prompt": "Explain tokenization", "response": "Tokenization splits text into smaller units like words or subwords for model input."}
+{"prompt": "What is a language model?", "response": "A language model predicts the probability distribution of sequences of words."}
+{"prompt": "Explain dropout", "response": "Dropout is a regularization technique that randomly disables neurons during training to prevent overfitting."}
+{"prompt": "What is precision in ML?", "response": "Precision is the fraction of true positives among all predicted positives."}
+{"prompt": "What is recall in ML?", "response": "Recall is the fraction of true positives among all actual positives."}
+{"prompt": "Explain F1 score", "response": "The F1 score is the harmonic mean of precision and recall, balancing both metrics."}
+{"prompt": "What is accuracy?", "response": "Accuracy is the fraction of correct predictions among all predictions."}
+{"prompt": "Explain confusion matrix", "response": "A confusion matrix summarizes classification performance by showing counts of TP, FP, TN, FN."}
+{"prompt": "What is a neural network?", "response": "A neural network is a computational model inspired by biological neurons, used for learning patterns."}
+{"prompt": "Explain backpropagation", "response": "Backpropagation computes gradients of loss with respect to weights using the chain rule."}
+{"prompt": "What is an embedding?", "response": "An embedding is a dense vector representation of data, often used for text or images."}
+{"prompt": "Explain vector databases", "response": "Vector databases store embeddings and enable efficient similarity search."}
+{"prompt": "What is ChromaDB?", "response": "ChromaDB is an open-source vector database for storing and querying embeddings."}
+{"prompt": "Explain semantic search", "response": "Semantic search retrieves results based on meaning rather than exact keyword matches."}
+{"prompt": "What is a reward model?", "response": "A reward model scores outputs based on preference data, guiding RLHF training."}
+{"prompt": "Explain DPO", "response": "Direct Preference Optimization aligns models by maximizing likelihood of preferred responses over dispreferred ones."}
+{"prompt": "What is PEFT?", "response": "Parameter-Efficient Fine-Tuning adapts large models by training only small subsets of parameters."}
+{"prompt": "Explain multi-agent systems", "response": "Multi-agent systems involve multiple agents interacting to solve tasks collaboratively or competitively."}
+{"prompt": "What is a prompt?", "response": "A prompt is the input text given to a language model to guide its output."}
+{"prompt": "Explain prompt engineering", "response": "Prompt engineering designs inputs to elicit desired outputs from language models."}
+{"prompt": "What is a dataset split?", "response": "Dataset split divides data into training, validation, and test sets for evaluation."}
+{"prompt": "Explain cross-validation", "response": "Cross-validation evaluates models by training and testing on multiple data folds."}
+{"prompt": "What is a hyperparameter?", "response": "A hyperparameter is a configuration variable set before training, like learning rate or batch size."}
+{"prompt": "Explain learning rate", "response": "Learning rate controls the step size in gradient descent updates."}
+{"prompt": "What is batch size?", "response": "Batch size is the number of samples processed before updating model parameters."}
+{"prompt": "Explain epochs", "response": "An epoch is one full pass through the training dataset."}
+{"prompt": "What is early stopping?", "response": "Early stopping halts training when validation performance stops improving."}
+{"prompt": "Explain regularization", "response": "Regularization techniques prevent overfitting by penalizing complex models."}
+{"prompt": "What is L2 regularization?", "response": "L2 regularization penalizes large weights by adding their squared values to the loss."}
+{"prompt": "Explain L1 regularization", "response": "L1 regularization encourages sparsity by penalizing absolute values of weights."}
+{"prompt": "What is a loss function?", "response": "A loss function measures the difference between predicted and true values."}
+{"prompt": "Explain cross-entropy loss", "response": "Cross-entropy loss measures the difference between predicted probability distribution and true labels."}
+{"prompt": "What is MSE?", "response": "Mean Squared Error is the average of squared differences between predicted and actual values."}
+{"prompt": "Explain MAE", "response": "Mean Absolute Error is the average of absolute differences between predicted and actual values."}
+{"prompt": "What is a GPU?", "response": "A GPU is a processor optimized for parallel computations, often used in ML training."}
+{"prompt": "Explain CPU vs GPU", "response": "CPUs handle general tasks, GPUs accelerate parallel workloads like matrix multiplications."}
+{"prompt": "What is RAM?", "response": "RAM is volatile memory used to store data for active processes."}
+{"prompt": "Explain vectorization", "response": "Vectorization converts operations into array-based computations for efficiency."}
+{"prompt": "What is NumPy?", "response": "NumPy is a Python library for numerical computing with arrays."}
+{"prompt": "Explain pandas", "response": "Pandas is a Python library for data manipulation and analysis using DataFrames."}
+{"prompt": "What is matplotlib?", "response": "Matplotlib is a Python library for creating static, animated, and interactive plots."}
+{"prompt": "Explain scikit-learn", "response": "Scikit-learn is a Python library for machine learning with simple APIs."}
+{"prompt": "What is Hugging Face?", "response": "Hugging Face is an open-source platform for NLP models and datasets."}
+{"prompt": "Explain Gradio", "response": "Gradio is a Python library for building interactive web demos for ML models."}
+{"prompt": "What is FastAPI?", "response": "FastAPI is a Python framework for building APIs quickly with type hints."}
+{"prompt": "Explain Streamlit", "response": "Streamlit is a Python library for building data apps with minimal code."}
+{"prompt": "What is JSONL?", "response": "JSONL is a file format with one JSON object per line."}
+{"prompt": "Explain YAML", "response": "YAML is a human-readable data serialization format often used for configs."}
+{"prompt": "What is Git?", "response": "Git is a version control system for tracking code changes."}
+{"prompt": "Explain GitHub", "response": "GitHub is a platform for hosting Git repositories and collaborating on code."}
+{"prompt": "What is pytest?", "response": "Pytest is a Python testing framework for writing and running unit tests."}
+{"prompt": "Explain unit testing", "response": "Unit testing verifies small, isolated pieces of code for correctness."}
+{"prompt": "What is integration testing?", "response": "Integration testing checks that different modules work together correctly."}
+{"prompt": "Explain CI/CD", "response": "CI/CD automates integration and deployment of code changes."}

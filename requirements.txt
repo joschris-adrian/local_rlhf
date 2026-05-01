@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+transformers
+datasets
+sentence-transformers
+faiss-cpu
+peft
+accelerate
+gradio
+numpy
+scikit-learn
+pytest

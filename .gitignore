@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+lrl/
+
+# Models (large binary files)
+models/base_model/
+models/sft_lora/
+models/reward_model/
+models/dpo_lora/
+
+# Data (generated artifacts)
+data/chunks.jsonl
+data/candidates.jsonl
+data/prefs.jsonl
+
+# Keep raw inputs
+!data/docs/
+!data/prompts.jsonl
+
+# Logs & checkpoints
+logs/
+logs_reward/
+logs_dpo/
+runs/
+*.log
+checkpoint-*/
+
+# FAISS index
+*.faiss
+*.index
+
+# Gradio cache
+gradio_cached_examples/
+.gradio/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
