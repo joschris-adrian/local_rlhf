@@ -192,6 +192,12 @@ These fixes are required when running with `transformers >= 4.45`:
 - [ ] **Smaller default model** — default `chat.yaml` to `llama3.2` or `gemma3:1b` 
       for faster first response on CPU
 
+### Frontend
+- [ ] **Document upload via UI** — upload `.txt` files directly from the Gradio interface 
+      and trigger re-indexing without touching the terminal
+- [ ] **Document summary tab** — one-click summary of the full indexed corpus using Ollama
+- [ ] **Document manager** — view, delete, and re-index individual files from the UI
+
 ### RAG Quality
 - [ ] **Chunk overlap** — add overlapping windows in `ingest.py` so context isn't 
       lost at chunk boundaries
